@@ -160,6 +160,31 @@ namespace Imageshop.Optimizely.Plugin
         }
 
         /// <summary>
+        /// Gets the appropriate credits for an Imageshop asset based on the specified culture
+        /// </summary>
+        /// <param name="asset">The Imageshop asset containing text metadata</param>
+        /// <param name="currentCulture">The culture to use for language-specific credits</param>
+        /// <returns>Credits string in the specified language, with fallback to English if needed</returns>
+        public static string GetCredits(this ImageshopAsset asset, CultureInfo currentCulture)
+        {
+            if (asset?.text == null)
+                return string.Empty;
+
+            var languageCode = currentCulture.TwoLetterISOLanguageName.ToLowerInvariant();
+
+            var langInfo = GetLanguageInfo(asset.text, languageCode);
+            var credits = langInfo?.credits;
+
+            if (string.IsNullOrEmpty(credits) && languageCode != "en")
+            {
+                var enInfo = GetLanguageInfo(asset.text, "en");
+                credits = enInfo?.credits;
+            }
+
+            return credits ?? string.Empty;
+        }
+
+        /// <summary>
         /// Retrieves alt text for a specific language from the asset's text metadata
         /// </summary>
         /// <param name="text">The text metadata from the Imageshop asset</param>
