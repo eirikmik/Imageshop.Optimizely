@@ -31,6 +31,14 @@ tinymce.PluginManager.add("imageshopoptimizelyplugin", function (ed, url) {
                 buttonTitle: "Insert/Upload Imageshop Image",
                 buttonTitleVideo: "Insert/Upload Imageshop Video"
             },
+            de: {
+                buttonTitle: "Imageshop-Bild einfügen/hochladen",
+                buttonTitleVideo: "Imageshop-Video einfügen/hochladen"
+            },
+            fr: {
+                buttonTitle: "Insérer/Télécharger une image Imageshop",
+                buttonTitleVideo: "Insérer/Télécharger une vidéo Imageshop"
+            },
             nb: {
                 buttonTitle: "Sett inn/Last opp Imageshop-bilde",
                 buttonTitleVideo: "Sett inn/Last opp Imageshop-video"

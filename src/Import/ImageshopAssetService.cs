@@ -146,7 +146,7 @@ public class ImageshopAssetService: IImageshopAssetService
     private string FindTitle(ImageshopAsset asset)
     {
         // Fix: Use an array and iterate, instead of using a foreach with multiple variables separated by commas
-        var titles = new[] { asset.text.en.title, asset.text.no.title, asset.text.da.title, asset.text.sv.title, asset.text.nb.title, asset.text.nn.title };
+        var titles = new[] { asset.text.en?.title, asset.text.no?.title, asset.text.da?.title, asset.text.sv?.title, asset.text.nb?.title, asset.text.nn?.title, asset.text.de?.title, asset.text.fr?.title };
         foreach (var lang in titles)
         {
             if (!string.IsNullOrWhiteSpace(lang))

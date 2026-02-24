@@ -126,6 +126,8 @@
         public Nb nb { get; set; }
         public Nn nn { get; set; }
         public Da da { get; set; }
+        public De de { get; set; }
+        public Fr fr { get; set; }
     }
 
     public class LangInfo
@@ -189,6 +191,14 @@
     }
 
     public class Da : LangInfo
+    {
+    }
+
+    public class De : LangInfo
+    {
+    }
+
+    public class Fr : LangInfo
     {
     }
 

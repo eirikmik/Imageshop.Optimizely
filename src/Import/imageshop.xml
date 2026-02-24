@@ -36,4 +36,28 @@
 			</cms>
 		</episerver>
 	</language>
+	<language name="Deutsch" id="de">
+		<episerver>
+			<cms>
+				<widget>
+					<thumbnailselector>
+						<importimageshoptitle>Bild aus Imageshop importieren</importimageshoptitle>
+						<importimageshopdocumenttitle>Dokument aus Imageshop importieren</importimageshopdocumenttitle>
+					</thumbnailselector>
+				</widget>
+			</cms>
+		</episerver>
+	</language>
+	<language name="Français" id="fr">
+		<episerver>
+			<cms>
+				<widget>
+					<thumbnailselector>
+						<importimageshoptitle>Importer une image depuis Imageshop</importimageshoptitle>
+						<importimageshopdocumenttitle>Importer un document depuis Imageshop</importimageshopdocumenttitle>
+					</thumbnailselector>
+				</widget>
+			</cms>
+		</episerver>
+	</language>
 </languages>

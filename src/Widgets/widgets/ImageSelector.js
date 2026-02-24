@@ -36,6 +36,7 @@
             getCultureText: function () {
                 var cultureTexts = {
                     "en": "Remove Image",
+                    "de": "Bild entfernen",
                     "fr": "Supprimer l'image",
                     "es": "Eliminar imagen",
                     "nb": "Fjern bilde",

@@ -217,6 +217,8 @@ namespace Imageshop.Optimizely.Plugin
                 "nn" => text.nn,
                 "sv" => text.sv,
                 "da" => text.da,
+                "de" => text.de,
+                "fr" => text.fr,
                 _ => null
             };
         }
